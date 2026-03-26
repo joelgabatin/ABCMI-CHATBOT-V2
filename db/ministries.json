@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "name": "Music Ministry",
+    "description": "Leading the congregation in worship through music and song. We glorify God with our voices and instruments, creating an atmosphere of praise and adoration.",
+    "meeting_time": "Saturdays, 4:00 PM",
+    "overseer": "Ptr. Fhey Coyoy",
+    "co_leader": "Bro. Daniel Paloma",
+    "location": "Main Sanctuary, ABCMI Main Church",
+    "contact": "musicministry@abcmi.org",
+    "slug": "music-ministry",
+    "activities": [
+      "Weekly worship rehearsals every Saturday",
+      "Monthly worship training and equipping sessions",
+      "Special music presentations during church anniversaries",
+      "Outreach worship events in communities",
+      "Annual worship concert"
+    ],
+    "visible": true
+  },
+  {
+    "id": 2,
+    "name": "Dance Ministry",
+    "description": "Expressing worship through movement and dance. We use the art of dance to praise God and minister to the congregation.",
+    "meeting_time": "Saturdays, 3:00 PM",
+    "overseer": "Sister Ana Villanueva",
+    "co_leader": "Sister Grace Palma",
+    "location": "Fellowship Hall, ABCMI Main Church",
+    "contact": "danceministry@abcmi.org",
+    "slug": "dance-ministry",
+    "activities": [
+      "Weekly dance rehearsals every Saturday afternoon",
+      "Quarterly recitals and performances",
+      "Outreach dance presentations in schools and communities",
+      "Annual dance showcase",
+      "Dance camps for youth"
+    ],
+    "visible": true
+  },
+  {
+    "id": 3,
+    "name": "Singles and Adults Ministry (SAM)",
+    "description": "Connecting single adults and mature members through fellowship, Bible study, and community service activities.",
+    "meeting_time": "Sundays after service",
+    "overseer": "Ptr. Billy Antero",
+    "co_leader": "Bro. Mark Santos",
+    "location": "Room 3, ABCMI Main Church",
+    "contact": "sam@abcmi.org",
+    "slug": "singles-adults-ministry",
+    "activities": [
+      "Weekly fellowship every Sunday after service",
+      "Monthly community outreach",
+      "Quarterly retreats and camps",
+      "Career and life skills seminars",
+      "Sports and recreational events"
+    ],
+    "visible": true
+  },
+  {
+    "id": 4,
+    "name": "Youth Ministry (ABCMI Youth)",
+    "description": "Empowering young people to live out their faith and become leaders for Christ. We build young disciples through relevant teaching and fellowship.",
+    "meeting_time": "Fridays, 6:00 PM",
+    "overseer": "Ptr. Emannuel Marbella",
+    "co_leader": "Sis. Joy Bernardo",
+    "location": "Youth Room, ABCMI Main Church",
+    "contact": "23535",
+    "slug": "youth-ministry",
+    "activities": [
+      "Weekly Friday night youth service",
+      "Monthly youth outreach in schools and communities",
+      "Annual youth camp",
+      "Youth discipleship groups (D-groups)",
+      "Youth leadership training"
+    ],
+    "visible": true
+  },
+  {
+    "id": 5,
+    "name": "Men's Ministry",
+    "description": "Building godly men through accountability, Bible study, and fellowship. We encourage men to lead their families and serve the church.",
+    "meeting_time": "Saturdays, 6:00 AM",
+    "overseer": "Ptr. Julio Coyoy",
+    "co_leader": "Bro. Ramon Flores",
+    "location": "Main Sanctuary, ABCMI Main Church",
+    "contact": "mensministry@abcmi.org",
+    "slug": "mens-ministry",
+    "activities": [
+      "Weekly Saturday morning prayer and Bible study (6 AM)",
+      "Monthly men's breakfast and fellowship",
+      "Quarterly men's retreat",
+      "Annual men's convention",
+      "Family life and marriage enrichment seminars"
+    ],
+    "visible": true
+  },
+  {
+    "id": 6,
+    "name": "Women's Ministry",
+    "description": "Nurturing women in their faith journey through Bible study, prayer, and mutual support. We build strong, godly women for Christ.",
+    "meeting_time": "Saturdays, 9:00 AM",
+    "overseer": "Ptr. Mirriam Anno",
+    "co_leader": "Sis. Rachel Bautista",
+    "location": "Room 2, ABCMI Main Church",
+    "contact": "womensministry@abcmi.org",
+    "slug": "womens-ministry",
+    "activities": [
+      "Weekly Saturday morning Bible study (9 AM)",
+      "Monthly women's prayer breakfast",
+      "Quarterly women's conference",
+      "Livelihood and skills training programs",
+      "Community outreach to women in need"
+    ],
+    "visible": true
+  },
+  {
+    "id": 7,
+    "name": "Children's Ministry",
+    "description": "Teaching children the Word of God in fun and engaging ways. We lay the foundation of faith in young hearts through creative lessons.",
+    "meeting_time": "Sundays during service",
+    "overseer": "Ptr. Divina Dangilan",
+    "co_leader": "Sis. Lovely Cruz",
+    "location": "Children's Room, ABCMI Main Church",
+    "contact": "childrens@abcmi.org",
+    "slug": "childrens-ministry",
+    "activities": [
+      "Sunday school every Sunday during main service",
+      "Weekly Vacation Bible School (summer)",
+      "Children's Christmas presentation",
+      "Monthly fun activities and crafts",
+      "Children's Day celebration"
+    ],
+    "visible": true
+  },
+  {
+    "id": 8,
+    "name": "Health Ministry",
+    "description": "Caring for the physical well-being of our community as an extension of Christ's love. We provide health education and assistance.",
+    "meeting_time": "Monthly health programs",
+    "overseer": "Ptr. Rosel Montero",
+    "co_leader": "Dr. Patricia Lim",
+    "location": "ABCMI Outreach Centers",
+    "contact": "health@abcmi.org",
+    "slug": "health-ministry",
+    "activities": [
+      "Monthly free medical missions in partner communities",
+      "Quarterly dental and eye care missions",
+      "Annual health fair",
+      "First aid and basic life support training",
+      "Health education seminars for church members"
+    ],
+    "visible": true
+  },
+  {
+    "id": 9,
+    "name": "Missions and Evangelism Ministry",
+    "description": "Spreading the Gospel locally and globally through church planting, outreach programs, and mission trips to unreached peoples.",
+    "meeting_time": "Monthly planning meetings",
+    "overseer": "Ptr. Ysrael Coyoy",
+    "co_leader": "Ptr. Frederick Dangilan",
+    "location": "ABCMI Main Church & Partner Churches",
+    "contact": "missions@abcmi.org",
+    "slug": "missions-evangelism",
+    "activities": [
+      "Monthly evangelism outreaches in unreached communities",
+      "Annual missions training seminar",
+      "Short-term mission trips",
+      "Church planting support",
+      "Prayer for missionaries and mission fields"
+    ],
+    "visible": true
+  },
+  {
+    "id": 10,
+    "name": "Discipleship Group",
+    "description": "Growing deeper in faith through intentional Bible study and one-on-one mentorship. We make disciples who make disciples.",
+    "meeting_time": "Weekly small groups",
+    "overseer": "Ptr. Marvin Anno",
+    "co_leader": "Bro. Stephen Reyes",
+    "location": "Various home venues",
+    "contact": "discipleship@abcmi.org",
+    "slug": "discipleship-group",
+    "activities": [
+      "Weekly small group meetings in homes",
+      "Monthly combined discipleship gathering",
+      "Quarterly discipleship training for group leaders",
+      "Annual discipleship camp",
+      "One-on-one mentoring pairs"
+    ],
+    "visible": true
+  },
+  {
+    "id": 11,
+    "name": "Counseling Ministry",
+    "description": "Providing spiritual and emotional support through confidential counseling sessions. We walk alongside those in need with compassion.",
+    "meeting_time": "By appointment",
+    "overseer": "Ptr. Josie Perilla-Cayto",
+    "co_leader": "Sis. Maria Fe Teneza",
+    "location": "Counseling Room, ABCMI Main Church",
+    "contact": "counseling@abcmi.org",
+    "slug": "counseling-ministry",
+    "activities": [
+      "Individual counseling sessions by appointment",
+      "Couples and family counseling",
+      "Grief support groups",
+      "Pre-marital counseling",
+      "Mental health awareness seminars"
+    ],
+    "visible": true
+  }
+]

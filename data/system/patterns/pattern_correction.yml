@@ -1,7 +1,6 @@
 flows:
   pattern_correction:
-    description: Handle a correction of a slot value.
-    name: pattern correction
+    description: System pattern triggered when the user wants to correct a previously provided value.
     steps:
-      - action: action_correct_flow_slot
-        next: "END"
+      - action: utter_correction_acknowledged
+        next: END

@@ -1,0 +1,19 @@
+id,branch_id,day,time,type,description,created_at
+1,1,Sunday,9:00 AM,Sunday Worship,Main worship service,2026-03-23 08:53:06.328859+00
+2,1,Wednesday,7:00 PM,Bible Study,Midweek Bible study,2026-03-23 08:53:06.328859+00
+3,1,Friday,6:00 PM,Youth Fellowship,Youth fellowship,2026-03-23 08:53:06.328859+00
+4,2,Sunday,10:00 AM,Sunday Worship,Morning worship,2026-03-23 08:53:06.328859+00
+5,2,Thursday,6:30 PM,Bible Study,Weekly Bible study,2026-03-23 08:53:06.328859+00
+6,3,Sunday,8:30 AM,Sunday Worship,Worship service,2026-03-23 08:53:06.328859+00
+7,4,Sunday,9:00 AM,Sunday Worship,Sunday morning service,2026-03-23 08:53:06.328859+00
+8,4,Tuesday,7:00 PM,Prayer Meeting,Corporate prayer,2026-03-23 08:53:06.328859+00
+9,5,Sunday,10:00 AM,Sunday Worship,Morning service,2026-03-23 08:53:06.328859+00
+10,6,Sunday,8:00 AM,Sunday Worship,Early morning worship,2026-03-23 08:53:06.328859+00
+11,6,Friday,7:00 PM,Cell Group,Home cell group,2026-03-23 08:53:06.328859+00
+12,7,Sunday,9:30 AM,Sunday Worship,Worship service,2026-03-23 08:53:06.328859+00
+13,8,Sunday,10:00 AM,Sunday Worship,Sunday service,2026-03-23 08:53:06.328859+00
+14,9,Sunday,9:00 AM,Sunday Worship,Morning worship,2026-03-23 08:53:06.328859+00
+15,10,Sunday,10:00 AM,Sunday Worship,Weekly service,2026-03-23 08:53:06.328859+00
+16,11,Sunday,9:00 AM,Sunday Worship,Sunday service,2026-03-23 08:53:06.328859+00
+17,12,Sunday,8:30 AM,Sunday Worship,Worship service,2026-03-23 08:53:06.328859+00
+18,13,Sunday,10:00 AM,Sunday Worship,International service,2026-03-23 08:53:06.328859+00

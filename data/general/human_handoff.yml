@@ -1,16 +1,19 @@
-version: "3.1"
 flows:
   human_handoff:
-    description: When you are unable to handle the request or the user is frustrated - offers to hand the user over to a live human agent. 
+    name: human handoff
+    description: |
+      When the user is frustrated, needs urgent help, or explicitly asks to speak with a person
+      or church staff member — offer to hand the user over to a live church staff member.
     steps:
       - collect: confirm_human_handoff
-        ask_before_filling: True
+        description: Whether the user confirms they want to be connected to church staff
+        ask_before_filling: true
         next:
           - if: slots.confirm_human_handoff
             then:
-            - action: utter_transferring_to_human
-            - action: action_human_handoff
-              next: END
+              - action: utter_transferring_to_human
+              - action: action_human_handoff
+                next: END
           - else:
             - action: utter_human_handoff_cancelled
               next: END

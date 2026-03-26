@@ -17,14 +17,6 @@ slots:
     type: any
     mappings:
       - type: from_llm
-  statement_month:
-    type: text
-    mappings:
-      - type: from_llm
-  statement_year:
-    type: text
-    mappings:
-      - type: from_llm
   confirmation:
     type: bool
     mappings:
@@ -33,6 +25,22 @@ slots:
     type: any
     mappings:
       - type: from_llm
+  full_name:
+    type: text
+    mappings:
+      - type: from_llm
+  email:
+    type: text
+    mappings:
+      - type: from_llm
+  phone:
+    type: text
+    mappings:
+      - type: from_llm
+  branch_id:
+    type: text
+    mappings:
+      - type: controlled
 
 session_config:
   session_expiration_time: 60

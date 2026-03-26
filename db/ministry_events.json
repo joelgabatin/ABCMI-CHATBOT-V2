@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "branch_ministry_id": 1,
+    "title": "Worship Workshop",
+    "date": "2026-04-05",
+    "time": "14:00",
+    "location": "Main Sanctuary",
+    "event_description": "Hands-on worship leading training for all musicians.",
+    "type": "Training"
+  },
+  {
+    "id": 2,
+    "branch_ministry_id": 1,
+    "title": "Praise Night",
+    "date": "2026-04-12",
+    "time": "18:00",
+    "location": "Main Sanctuary",
+    "event_description": "An evening of worship and praise open to all.",
+    "type": "Service"
+  },
+  {
+    "id": 3,
+    "branch_ministry_id": 4,
+    "title": "Youth Camp 2026",
+    "date": "2026-05-10",
+    "time": "08:00",
+    "location": "Camp John Hay, Baguio",
+    "event_description": "Annual youth camp for spiritual formation and fellowship.",
+    "type": "Retreat"
+  },
+  {
+    "id": 4,
+    "branch_ministry_id": 4,
+    "title": "Youth Outreach",
+    "date": "2026-04-18",
+    "time": "09:00",
+    "location": "Burnham Park, Baguio",
+    "event_description": "Gospel sharing and community service at the park.",
+    "type": "Outreach"
+  },
+  {
+    "id": 5,
+    "branch_ministry_id": 9,
+    "title": "Mission Training",
+    "date": "2026-04-25",
+    "time": "09:00",
+    "location": "Fellowship Hall",
+    "event_description": "Training for upcoming mission trip to Laos.",
+    "type": "Training"
+  },
+  {
+    "id": 6,
+    "branch_ministry_id": 12,
+    "title": "Branch Praise Night",
+    "date": "2026-04-20",
+    "time": "18:00",
+    "location": "Branch 2 Hall",
+    "event_description": "Worship night for branch 2 music ministry.",
+    "type": "Service"
+  },
+  {
+    "id": 7,
+    "branch_ministry_id": 13,
+    "title": "Youth Fellowship",
+    "date": "2026-04-11",
+    "time": "17:00",
+    "location": "Branch 2 Hall",
+    "event_description": "Monthly fellowship and Bible sharing for youth.",
+    "type": "Fellowship"
+  }
+]

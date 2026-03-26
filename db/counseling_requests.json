@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "full_name": "John Doe",
+    "contact_number": "09123456789",
+    "address": "Baguio City",
+    "facebook_account": "fb.com/johndoe",
+    "preferred_date": "2024-04-10",
+    "preferred_time": "9am",
+    "counseling_type": "face-to-face",
+    "is_member": true,
+    "concern": "Spiritual guidance and growth.",
+    "status": "pending",
+    "admin_notes": null
+  },
+  {
+    "id": 2,
+    "full_name": "Jane Smith",
+    "contact_number": "09987654321",
+    "address": "La Trinidad",
+    "facebook_account": null,
+    "preferred_date": "2024-04-11",
+    "preferred_time": "2pm",
+    "counseling_type": "video",
+    "is_member": false,
+    "concern": "Family relationship counseling.",
+    "status": "approved",
+    "admin_notes": null
+  },
+  {
+    "id": 3,
+    "full_name": "Peter Parker",
+    "contact_number": "09112223333",
+    "address": "New York St, Baguio",
+    "facebook_account": "fb.com/spiderman",
+    "preferred_date": "2024-04-12",
+    "preferred_time": "10am",
+    "counseling_type": "call",
+    "is_member": true,
+    "concern": "Work-life balance and stress management.",
+    "status": "pending",
+    "admin_notes": null
+  },
+  {
+    "id": 4,
+    "full_name": "Mary Jane",
+    "contact_number": "09445556666",
+    "address": "Itogon, Benguet",
+    "facebook_account": null,
+    "preferred_date": "2024-04-13",
+    "preferred_time": "3pm",
+    "counseling_type": "face-to-face",
+    "is_member": true,
+    "concern": "Pre-marital counseling.",
+    "status": "completed",
+    "admin_notes": null
+  }
+]

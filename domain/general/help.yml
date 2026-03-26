@@ -1,0 +1,26 @@
+version: "3.1"
+
+responses:
+  utter_flow_completed:
+    - text: "Is there anything else I can help you with today?"
+      metadata:
+        rephrase: True
+    - text: "Done! Let me know if there's anything else you need."
+      metadata:
+        rephrase: True
+    - text: "All set! What else can I do for you?"
+      metadata:
+        rephrase: True
+
+  utter_correction_acknowledged:
+    - text: "Of course! Let me update that for you."
+      metadata:
+        rephrase: True
+    - text: "No problem — let's correct that."
+      metadata:
+        rephrase: True
+
+  utter_search_result:
+    - text: "Here's what I found for you:"
+      metadata:
+        rephrase: True

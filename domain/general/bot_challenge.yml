@@ -1,4 +1,10 @@
+version: "3.1"
 
 responses:
   utter_bot_challenge:
-    - text: "You got it - I’m a virtual agent. I’ll do my best to help with your {skills_summary}."
+    - text: "Yes, I'm {agent_name} — a virtual assistant for {church_name}. While I'm not human, I'm here to help you connect with our church community. How can I assist you?"
+      metadata:
+        rephrase: True
+    - text: "I'm a chatbot named {agent_name}, created to help members and visitors of {church_name}. I'll do my best to assist you with your church needs!"
+      metadata:
+        rephrase: True

@@ -1,0 +1,19 @@
+{
+  "methods": [
+    {
+      "type": "GCash",
+      "link": "https://gcash.com",
+      "instructions": "Send to GCash number: 0917-XXX-XXXX (ABCMI). Use your full name as reference."
+    },
+    {
+      "type": "Bank Transfer",
+      "link": "",
+      "instructions": "BDO Account: 1234-5678-9012. Account Name: Arise and Build for Christ Ministries Inc."
+    },
+    {
+      "type": "In-Person (Sunday Service)",
+      "link": "",
+      "instructions": "Tithes and offerings are collected during Sunday worship services at all branches."
+    }
+  ]
+}

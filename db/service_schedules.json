@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "branch_id": 1,
+    "day": "Sunday",
+    "time": "9:00 AM",
+    "type": "Sunday Worship",
+    "description": "Main worship service"
+  },
+  {
+    "id": 2,
+    "branch_id": 1,
+    "day": "Wednesday",
+    "time": "7:00 PM",
+    "type": "Bible Study",
+    "description": "Midweek Bible study"
+  },
+  {
+    "id": 3,
+    "branch_id": 1,
+    "day": "Friday",
+    "time": "6:00 PM",
+    "type": "Youth Fellowship",
+    "description": "Youth fellowship"
+  },
+  {
+    "id": 4,
+    "branch_id": 2,
+    "day": "Sunday",
+    "time": "10:00 AM",
+    "type": "Sunday Worship",
+    "description": "Morning worship"
+  },
+  {
+    "id": 5,
+    "branch_id": 2,
+    "day": "Thursday",
+    "time": "6:30 PM",
+    "type": "Bible Study",
+    "description": "Weekly Bible study"
+  },
+  {
+    "id": 6,
+    "branch_id": 3,
+    "day": "Sunday",
+    "time": "8:30 AM",
+    "type": "Sunday Worship",
+    "description": "Worship service"
+  },
+  {
+    "id": 7,
+    "branch_id": 4,
+    "day": "Sunday",
+    "time": "9:00 AM",
+    "type": "Sunday Worship",
+    "description": "Sunday morning service"
+  },
+  {
+    "id": 8,
+    "branch_id": 4,
+    "day": "Tuesday",
+    "time": "7:00 PM",
+    "type": "Prayer Meeting",
+    "description": "Corporate prayer"
+  },
+  {
+    "id": 9,
+    "branch_id": 5,
+    "day": "Sunday",
+    "time": "10:00 AM",
+    "type": "Sunday Worship",
+    "description": "Morning service"
+  },
+  {
+    "id": 10,
+    "branch_id": 6,
+    "day": "Sunday",
+    "time": "8:00 AM",
+    "type": "Sunday Worship",
+    "description": "Early morning worship"
+  },
+  {
+    "id": 11,
+    "branch_id": 6,
+    "day": "Friday",
+    "time": "7:00 PM",
+    "type": "Cell Group",
+    "description": "Home cell group"
+  },
+  {
+    "id": 12,
+    "branch_id": 7,
+    "day": "Sunday",
+    "time": "9:30 AM",
+    "type": "Sunday Worship",
+    "description": "Worship service"
+  },
+  {
+    "id": 13,
+    "branch_id": 8,
+    "day": "Sunday",
+    "time": "10:00 AM",
+    "type": "Sunday Worship",
+    "description": "Sunday service"
+  },
+  {
+    "id": 14,
+    "branch_id": 9,
+    "day": "Sunday",
+    "time": "9:00 AM",
+    "type": "Sunday Worship",
+    "description": "Morning worship"
+  },
+  {
+    "id": 15,
+    "branch_id": 10,
+    "day": "Sunday",
+    "time": "10:00 AM",
+    "type": "Sunday Worship",
+    "description": "Weekly service"
+  },
+  {
+    "id": 16,
+    "branch_id": 11,
+    "day": "Sunday",
+    "time": "9:00 AM",
+    "type": "Sunday Worship",
+    "description": "Sunday service"
+  },
+  {
+    "id": 17,
+    "branch_id": 12,
+    "day": "Sunday",
+    "time": "8:30 AM",
+    "type": "Sunday Worship",
+    "description": "Worship service"
+  },
+  {
+    "id": 18,
+    "branch_id": 13,
+    "day": "Sunday",
+    "time": "10:00 AM",
+    "type": "Sunday Worship",
+    "description": "International service"
+  }
+]

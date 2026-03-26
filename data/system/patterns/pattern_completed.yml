@@ -1,7 +1,6 @@
-flows: 
+flows:
   pattern_completed:
-    description: A flow has been completed and there is nothing else to be done
-    if: False
+    description: System pattern triggered when a flow completes successfully. Offers a follow-up prompt.
     steps:
-      - noop: true
+      - action: utter_flow_completed
         next: END

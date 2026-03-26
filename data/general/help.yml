@@ -1,9 +1,8 @@
 flows:
   help:
-    description: This flow addresses user inquiries about the agent's capabilities.
-      It starts by acknowledging the user's request and providing a clear overview of
-      key skills and services. This helps users understand how the agent can assist
-      them effectively.
     name: help
+    description: |
+      Show the user what this church assistant can help with — when they ask "what can you do?",
+      "help", "what are your features?", or similar capability questions.
     steps:
       - action: utter_help

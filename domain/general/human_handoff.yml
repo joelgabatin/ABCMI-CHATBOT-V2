@@ -1,31 +1,32 @@
 version: "3.1"
-actions:
-  - "action_human_handoff"
 
-slots: 
- confirm_human_handoff:
-    type: "bool"
+actions:
+  - action_human_handoff
+
+slots:
+  confirm_human_handoff:
+    type: bool
     mappings:
-      - type: "from_llm"
+      - type: from_llm
 
 responses:
   utter_ask_confirm_human_handoff:
-    - text: "Do you want to be connected to a {bank_name} specialist?"
+    - text: "Would you like me to connect you with a member of our {church_name} staff?"
       buttons:
         - payload: "/SetSlots(confirm_human_handoff=True)"
-          title: "Yes"
+          title: "Yes, please"
         - payload: "/SetSlots(confirm_human_handoff=False)"
-          title: "No"
+          title: "No, that's okay"
 
   utter_transferring_to_human:
-    - text: "I'm connecting you with a {bank_name} specialist now. They'll be with you shortly!"
+    - text: "Of course! I'm connecting you with a {church_name} staff member now. They'll be with you shortly. God bless you while you wait! 🙏"
       metadata:
         rephrase: True
 
   utter_human_handoff_cancelled:
-    - text: "No problem! I'll continue helping you with your {bank_name} banking needs. What else can I assist you with?"
+    - text: "No problem at all! I'm here to help. What else can I assist you with regarding {church_name}?"
       metadata:
         rephrase: True
 
   utter_transfer_to_manager:
-    - text: "I will transfer the following summary of our conversation to the {bank_name} Callback Manager:\n{summary}"
+    - text: "I'm forwarding a summary of our conversation to the {church_name} staff:\n{summary}"

@@ -1,39 +1,49 @@
 version: "3.1"
 
 slots:
-  bank_name:
+  church_name:
     type: text
-    initial_value: "Fenlo"
+    initial_value: "ABCMI"
+    mappings:
+      - type: controlled
+  agent_name:
+    type: text
+    initial_value: "Grace"
     mappings:
       - type: controlled
   skills_summary:
     type: text
-    initial_value: "transferring money, managing authorised payees, checking an account balance, blocking a card, and answering your general finance enquiries"
+    initial_value: "church service schedules, prayer requests, events, ministries, Bible study, counseling, donations, and spiritual resources"
     mappings:
       - type: controlled
   example_questions:
     type: text
     initial_value: |
-      - What's my account balance?
-      - Transfer $50 to Alice today.
-      - Block my Visa temporarily.
-      - Download my June 2024 statement as a PDF.
-    mappings:
-      - type: controlled
-  agent_name:
-    type: text
-    initial_value: "Finley"
+      - What are this Sunday's service times?
+      - I'd like to submit a prayer request.
+      - What events are coming up?
+      - How can I join a ministry?
+      - Tell me about daily Bible reading.
     mappings:
       - type: controlled
 
 responses:
   utter_greeting:
-    - text: "Hi there! I'm {agent_name} 👋. I can help you with {skills_summary}. \n Here's a few things you can ask me: {example_questions} \n How can I help you today?"
+    - text: "Welcome to {church_name}! I'm {agent_name}, your church assistant. I can help you with {skills_summary}.\n\nHere are a few things you can ask me:\n{example_questions}\n\nHow can I serve you today?"
       metadata:
         rephrase: True
+
   utter_hello:
-    - text: "Hi nice to meet you - I'm here to help with your {bank_name} account. How can I assist you?"
+    - text: "Hello! I'm {agent_name}, here to help you connect with {church_name}. How can I assist you today?"
       metadata:
         rephrase: True
+
   utter_help:
-    - text: "I can help you with {skills_summary}. \n\n Here's a few things you can ask me: \n {example_questions}"
+    - text: "I can help you with {skills_summary}.\n\nHere are a few things you can ask me:\n{example_questions}"
+      metadata:
+        rephrase: True
+
+  utter_session_start:
+    - text: "Welcome to {church_name}! I'm {agent_name}, your church assistant. 🙏\n\nI can help you with service schedules, prayer requests, events, ministries, Bible study, counseling, and more.\n\nHow can I serve you today?"
+      metadata:
+        rephrase: True

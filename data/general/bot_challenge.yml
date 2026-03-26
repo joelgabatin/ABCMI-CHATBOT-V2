@@ -1,6 +1,8 @@
 flows:
   bot_challenge:
     name: bot challenge
-    description: This flow clarifies that the user is talking to a chatbot, when the user ask if they are talking to a chatbot or a human
+    description: |
+      Clarify that the user is talking to a chatbot named Grace, when they ask
+      "are you a bot?", "are you a robot?", "am I talking to a human?", or similar questions.
     steps:
       - action: utter_bot_challenge

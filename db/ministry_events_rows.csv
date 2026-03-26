@@ -1,0 +1,8 @@
+id,branch_ministry_id,title,date,time,location,event_description,type,created_at
+1,1,Worship Workshop,2026-04-05,14:00,Main Sanctuary,Hands-on worship leading training for all musicians.,Training,2026-03-23 19:56:38.910793+00
+2,1,Praise Night,2026-04-12,18:00,Main Sanctuary,An evening of worship and praise open to all.,Service,2026-03-23 19:56:38.910793+00
+3,4,Youth Camp 2026,2026-05-10,08:00,"Camp John Hay, Baguio",Annual youth camp for spiritual formation and fellowship.,Retreat,2026-03-23 19:56:38.910793+00
+4,4,Youth Outreach,2026-04-18,09:00,"Burnham Park, Baguio",Gospel sharing and community service at the park.,Outreach,2026-03-23 19:56:38.910793+00
+5,9,Mission Training,2026-04-25,09:00,Fellowship Hall,Training for upcoming mission trip to Laos.,Training,2026-03-23 19:56:38.910793+00
+6,12,Branch Praise Night,2026-04-20,18:00,Branch 2 Hall,Worship night for branch 2 music ministry.,Service,2026-03-23 19:56:38.910793+00
+7,13,Youth Fellowship,2026-04-11,17:00,Branch 2 Hall,Monthly fellowship and Bible sharing for youth.,Fellowship,2026-03-23 19:56:38.910793+00

@@ -1,6 +1,6 @@
 flows:
   hello:
-    description: Flow for greeting the user hello
     name: hello
+    description: Greet the user warmly when they say hello, hi, good morning, or any other greeting.
     steps:
       - action: utter_hello

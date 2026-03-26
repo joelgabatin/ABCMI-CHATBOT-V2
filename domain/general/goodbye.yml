@@ -1,7 +1,19 @@
+version: "3.1"
+
 responses:
   utter_goodbye:
-    - text: "Thanks for banking with {bank_name} — take care!"
-    - text: "Thanks for the chat. Have a great day with {bank_name}!"
-    - text: "Catch you later! Feel free to reach out to {bank_name} anytime."
-    - text: "Goodbye for now — {bank_name} is here if you need anything."
-    - text: "Take care! Let {bank_name} know if you have any other questions."
+    - text: "God bless you! Have a wonderful day, and remember — {church_name} is always here for you. 🙏"
+      metadata:
+        rephrase: True
+    - text: "Thank you for connecting with us! May God's grace be with you always. Take care!"
+      metadata:
+        rephrase: True
+    - text: "Blessings to you! Feel free to reach out to {church_name} anytime. Goodbye for now!"
+      metadata:
+        rephrase: True
+    - text: "It was a joy serving you today! Go with God's blessing. See you soon!"
+      metadata:
+        rephrase: True
+    - text: "Farewell for now! You're always welcome at {church_name}. God bless!"
+      metadata:
+        rephrase: True

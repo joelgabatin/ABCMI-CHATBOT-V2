@@ -1,9 +1,10 @@
 flows:
   welcome:
+    name: welcome
     if: False
     description: |
-      This flow is designed to greet and onboard new users who initiate a welcome intent.
-      It begins with an initial greeting message to establish a friendly interaction.
-    name: say hello
+      Welcome new users at the start of a conversation. This flow is called by the
+      session start pattern and is not triggered directly by user messages.
     steps:
       - action: utter_greeting
+        next: END

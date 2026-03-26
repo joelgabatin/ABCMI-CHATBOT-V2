@@ -1,0 +1,21 @@
+id,name,role,email,phone,branch_id,status,joined_year,created_at
+1,Ptr. Ysrael Coyoy,Senior Pastor,ysrael@abcmi.org,+63 912 345 6789,1,active,2001,2026-03-23 08:53:06.328859+00
+2,Ptr. Fhey Coyoy,Associate Pastor,fhey@abcmi.org,+63 912 345 6790,1,active,2001,2026-03-23 08:53:06.328859+00
+3,Ptr. Julio Coyoy,Pastor,julio@abcmi.org,+63 912 345 6791,2,active,2005,2026-03-23 08:53:06.328859+00
+4,Ptr. Ernesto Paleyan,Pastor,ernesto@abcmi.org,+63 912 345 6792,3,active,2008,2026-03-23 08:53:06.328859+00
+5,Ptr. Domingo Coyoy,Pastor,domingo@abcmi.org,+63 912 345 6793,4,active,2010,2026-03-23 08:53:06.328859+00
+6,Ptr. Dionisio Balangyao,Pastor,dionisio@abcmi.org,+63 912 345 6794,5,active,2012,2026-03-23 08:53:06.328859+00
+7,Ptr. Elmo Salingbay,Pastor,elmo@abcmi.org,+63 912 345 6795,6,active,2009,2026-03-23 08:53:06.328859+00
+8,Ptr. Isidra Pait,Pastora,isidra@abcmi.org,+63 912 345 6796,6,active,2009,2026-03-23 08:53:06.328859+00
+9,Ptr. Josie Perilla-Cayto,Pastora,josie@abcmi.org,+63 912 345 6797,6,active,2010,2026-03-23 08:53:06.328859+00
+10,Ptr. Maria Fe Teneza,Pastora,mariafe@abcmi.org,+63 912 345 6798,7,active,2007,2026-03-23 08:53:06.328859+00
+11,Ptr. Rolando Teneza,Pastor,rolando@abcmi.org,+63 912 345 6799,7,active,2007,2026-03-23 08:53:06.328859+00
+12,Ptr. Gerry Teneza,Pastor,gerry@abcmi.org,+63 912 345 6800,7,active,2008,2026-03-23 08:53:06.328859+00
+13,Ptr. Rosel Montero,Pastora,rosel@abcmi.org,+63 912 345 6801,8,active,2015,2026-03-23 08:53:06.328859+00
+14,Ptr. Marvin Anno,Pastor,marvin@abcmi.org,+63 912 345 6802,9,active,2013,2026-03-23 08:53:06.328859+00
+15,Ptr. Mirriam Anno,Pastora,mirriam@abcmi.org,+63 912 345 6803,9,active,2013,2026-03-23 08:53:06.328859+00
+16,Ptr. Dacanay Isidre,Pastor,dacanay@abcmi.org,+63 912 345 6804,10,active,2016,2026-03-23 08:53:06.328859+00
+17,Ptr. Frederick Dangilan,Pastor,frederick@abcmi.org,+63 912 345 6805,,active,2011,2026-03-23 08:53:06.328859+00
+18,Ptr. Divina Dangilan,Pastora,divina@abcmi.org,+63 912 345 6806,,active,2011,2026-03-23 08:53:06.328859+00
+19,Ptr. Billy Antero,Pastor,billy@abcmi.org,+63 912 345 6807,12,active,2014,2026-03-23 08:53:06.328859+00
+20,Ptr. Emannuel Marbella,Pastor,emannuel@abcmi.org,+63 912 345 6808,13,active,2019,2026-03-23 08:53:06.328859+00

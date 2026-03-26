@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "name": "ABCMI Main Church",
+    "location": "East Quirino Hill, Baguio City",
+    "status": "active",
+    "member_count": 245,
+    "established": 2001,
+    "region_id": 1,
+    "maps_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d286.2072388206883!2d120.59408458565157!3d16.43026620500828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391a3ddcb21fce3%3A0xefb4967a04f88e64!2sArise%20And%20Build%20For%20Christ%20Ministries%20Inc.!5e1!3m2!1sen!2sph!4v1774314393387!5m2!1sen!2sph"
+  },
+  {
+    "id": 2,
+    "name": "Camp 8 Branch",
+    "location": "Camp 8, Baguio City",
+    "status": "active",
+    "member_count": 87,
+    "established": 2005,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 3,
+    "name": "San Carlos Branch",
+    "location": "San Carlos, Baguio City",
+    "status": "active",
+    "member_count": 64,
+    "established": 2008,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 4,
+    "name": "Kias Branch",
+    "location": "Kias, Baguio City",
+    "status": "active",
+    "member_count": 53,
+    "established": 2010,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 5,
+    "name": "Patiacan Branch",
+    "location": "Patiacan, Quirino, Ilocos Sur",
+    "status": "active",
+    "member_count": 41,
+    "established": 2012,
+    "region_id": 2,
+    "maps_url": null
+  },
+  {
+    "id": 6,
+    "name": "Villa Conchita Branch",
+    "location": "Villa Conchita, Manabo, Abra",
+    "status": "active",
+    "member_count": 78,
+    "established": 2009,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 7,
+    "name": "Casacgudan Branch",
+    "location": "Casacgudan, Manabo, Abra",
+    "status": "active",
+    "member_count": 92,
+    "established": 2007,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 8,
+    "name": "San Juan Branch",
+    "location": "San Juan, Abra",
+    "status": "active",
+    "member_count": 35,
+    "established": 2015,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 9,
+    "name": "Dianawan Branch",
+    "location": "Dianawan, Maria Aurora, Aurora",
+    "status": "active",
+    "member_count": 48,
+    "established": 2013,
+    "region_id": 4,
+    "maps_url": null
+  },
+  {
+    "id": 10,
+    "name": "Lower Decoliat Branch",
+    "location": "Lower Decoliat, Alfonso Castaneda, Nueva Vizcaya",
+    "status": "active",
+    "member_count": 31,
+    "established": 2016,
+    "region_id": 3,
+    "maps_url": null
+  },
+  {
+    "id": 11,
+    "name": "Dalic Branch",
+    "location": "Dalic, Bontoc, Mt. Province",
+    "status": "active",
+    "member_count": 56,
+    "established": 2011,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 12,
+    "name": "Ansagan Branch",
+    "location": "Ansagan, Tuba, Benguet",
+    "status": "active",
+    "member_count": 44,
+    "established": 2014,
+    "region_id": 1,
+    "maps_url": null
+  },
+  {
+    "id": 13,
+    "name": "Vientiane Mission",
+    "location": "Vientiane, Laos",
+    "status": "active",
+    "member_count": 22,
+    "established": 2019,
+    "region_id": 5,
+    "maps_url": null
+  }
+]

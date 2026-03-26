@@ -1,5 +1,44 @@
+# Environment & secrets
+.env
+*.env.local
 
+# Rasa model binaries (large files)
 models/
-*.pyc
-__pycache__/
 .rasa/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Session DB temp files (written at runtime)
+/tmp/abcmi-church-agent/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage

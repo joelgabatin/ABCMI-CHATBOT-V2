@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "CAR"
+  },
+  {
+    "id": 2,
+    "name": "Region I"
+  },
+  {
+    "id": 3,
+    "name": "Region II"
+  },
+  {
+    "id": 4,
+    "name": "Region III"
+  },
+  {
+    "id": 5,
+    "name": "International"
+  }
+]

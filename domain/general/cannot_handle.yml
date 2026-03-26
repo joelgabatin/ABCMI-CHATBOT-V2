@@ -1,8 +1,10 @@
+version: "3.1"
+
 responses:
   utter_no_relevant_answer_found:
-    - text: "I'm sorry, I can't help with that request. You can try asking about your {bank_name} account balance, transfers, card management, or say 'help' to see what I can do."
+    - text: "I'm sorry, I wasn't able to find an answer to that. I can help with service schedules, prayer requests, events, ministries, Bible study, counseling, and donations. Say 'help' to see everything I can do!"
       metadata:
         rephrase: True
-    - text: "I'm not able to assist with that. I can help with {bank_name} banking tasks like checking balances, managing cards, or transferring money. What would you like to do?"
+    - text: "I'm not quite sure how to help with that. Would you like to connect with a {church_name} staff member, or perhaps I can help you with something else?"
       metadata:
         rephrase: True

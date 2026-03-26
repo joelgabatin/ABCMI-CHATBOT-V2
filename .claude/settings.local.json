@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for d:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/Acer Nitro 5/Desktop/GITHUB REPOSITORIES/RASA DEVELOPMENT VERSIONS/RASA-CHATBOT-DEV-AGENT/.claude/**)",
+      "Bash(done)",
+      "Skill(scaffold)"
+    ]
+  }
+}

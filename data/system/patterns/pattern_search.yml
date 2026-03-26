@@ -1,8 +1,6 @@
 flows:
   pattern_search:
-    name: pattern_search
-    description: Flow for handling knowledge-based questions
+    description: System pattern triggered when the EnterpriseSearchPolicy handles a query via FAQ document retrieval.
     steps:
-    - id: 0_action_trigger_search
-      next: END
-      action: action_trigger_search
+      - action: utter_search_result
+        next: END
